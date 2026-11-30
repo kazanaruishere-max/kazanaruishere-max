@@ -63,35 +63,35 @@
 
 ### 👷 Currently Working On
 
-- [kazanaruishere-max/OpenAeterna](https://github.com/kazanaruishere-max/OpenAeterna) - Deterministic XAUUSD quantitative research engine (AGPL-3.0-only)
 - [kazanaruishere-max/Opencode-Config](https://github.com/kazanaruishere-max/Opencode-Config) - 
+- [kazanaruishere-max/AETERNA](https://github.com/kazanaruishere-max/AETERNA) - 
+- [kazanaruishere-max/OpenAeterna](https://github.com/kazanaruishere-max/OpenAeterna) - Deterministic XAUUSD quantitative research engine (AGPL-3.0-only)
 - [kazanaruishere-max/Test-soal-LKS-AI-ENGINEER](https://github.com/kazanaruishere-max/Test-soal-LKS-AI-ENGINEER) - 
 - [IDARRRZ/agate-game](https://github.com/IDARRRZ/agate-game) - 
-- [kazanaruishere-max/SEITH-MARKET-IDX](https://github.com/kazanaruishere-max/SEITH-MARKET-IDX) - SEITH AI UNTUK HACKATON MARKET IDX
 
 ### 🌱 Latest Projects
 
 - [kazanaruishere-max/OpenAeterna](https://github.com/kazanaruishere-max/OpenAeterna) - Deterministic XAUUSD quantitative research engine (AGPL-3.0-only)
+- [kazanaruishere-max/AETERNA](https://github.com/kazanaruishere-max/AETERNA) - 
 - [kazanaruishere-max/SEITH-WARDEN](https://github.com/kazanaruishere-max/SEITH-WARDEN) - 
 - [kazanaruishere-max/Test-soal-LKS-AI-ENGINEER](https://github.com/kazanaruishere-max/Test-soal-LKS-AI-ENGINEER) - 
 - [kazanaruishere-max/SEITH-MARKET-IDX](https://github.com/kazanaruishere-max/SEITH-MARKET-IDX) - SEITH AI UNTUK HACKATON MARKET IDX
-- [kazanaruishere-max/Proxy-Opencode](https://github.com/kazanaruishere-max/Proxy-Opencode) - 
 
 ### 🔨 Recent Pull Requests
 
-- [docs: add 10 critical engineering Q&amp;As and vendor repository links in README](https://github.com/kazanaruishere-max/SEITH-MARKET-IDX/pull/53) on [kazanaruishere-max/SEITH-MARKET-IDX](https://github.com/kazanaruishere-max/SEITH-MARKET-IDX)
-- [docs: condense 3-minute video script to 299 words for ~2m50s ElevenLabs timing](https://github.com/kazanaruishere-max/SEITH-MARKET-IDX/pull/52) on [kazanaruishere-max/SEITH-MARKET-IDX](https://github.com/kazanaruishere-max/SEITH-MARKET-IDX)
-- [docs: add 3-minute video demo script and storyboard for elevenlabs](https://github.com/kazanaruishere-max/SEITH-MARKET-IDX/pull/51) on [kazanaruishere-max/SEITH-MARKET-IDX](https://github.com/kazanaruishere-max/SEITH-MARKET-IDX)
-- [fix(web): fallback to nested anomaly z and flag in RankingTable](https://github.com/kazanaruishere-max/SEITH-MARKET-IDX/pull/50) on [kazanaruishere-max/SEITH-MARKET-IDX](https://github.com/kazanaruishere-max/SEITH-MARKET-IDX)
-- [feat(web): ssot displayScore, remove hardcode caps, and qualify docs](https://github.com/kazanaruishere-max/SEITH-MARKET-IDX/pull/49) on [kazanaruishere-max/SEITH-MARKET-IDX](https://github.com/kazanaruishere-max/SEITH-MARKET-IDX)
+- [test(runtime): implement restart gap replay E2E verification suite](https://github.com/kazanaruishere-max/AETERNA/pull/88) on [kazanaruishere-max/AETERNA](https://github.com/kazanaruishere-max/AETERNA)
+- [feat(runtime): implement restart gap detection and replay engine](https://github.com/kazanaruishere-max/AETERNA/pull/87) on [kazanaruishere-max/AETERNA](https://github.com/kazanaruishere-max/AETERNA)
+- [feat(db): idempotent restart gap migration and replay repository methods](https://github.com/kazanaruishere-max/AETERNA/pull/86) on [kazanaruishere-max/AETERNA](https://github.com/kazanaruishere-max/AETERNA)
+- [feat(schema): add restart gap replay schema and domain models](https://github.com/kazanaruishere-max/AETERNA/pull/85) on [kazanaruishere-max/AETERNA](https://github.com/kazanaruishere-max/AETERNA)
+- [docs(runtime): define restart gap replay contract](https://github.com/kazanaruishere-max/AETERNA/pull/84) on [kazanaruishere-max/AETERNA](https://github.com/kazanaruishere-max/AETERNA)
 
 ### ⭐ Recent Stars
 
-- [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) - Keep your coding agent up to date with the latest web best practices
-- [suislanchez/polymarket-kalshi-weather-bot](https://github.com/suislanchez/polymarket-kalshi-weather-bot) - Multi-platform prediction market trading bot: trades weather temperature markets on Kalshi (KXHIGH series) and Polymarket using 31-member GFS ensemble forecasts &#43; BTC 5-min microstructure signals. Kelly criterion sizing, signal calibration, React dashboard. (Highest profits $1.8k)
-- [qybaihe/bla](https://github.com/qybaihe/bla) - 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server &amp; CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors &amp; Android DEX against AI reverse-engineering agents (REA).
-- [0xemmkty/QuantMuse](https://github.com/0xemmkty/QuantMuse) - A comprehensive quantitative trading system with AI-powered analysis, real-time data processing, and advanced risk management
-- [google-research/timesfm](https://github.com/google-research/timesfm) - TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.
+- [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) - &#34;CLI-Anything: Making ALL Software Agent-Native&#34; -- CLI-Hub: https://clianything.cc/
+- [zadescoxp/order-flow-screener](https://github.com/zadescoxp/order-flow-screener) - Free open source order flow screener for spot and perpetual trade orders. 
+- [google/adk-python](https://github.com/google/adk-python) - An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.
+- [chanke17/KuroCat](https://github.com/chanke17/KuroCat) - KuroCat — Free open-source native desktop cat pet &amp; OBS overlay (Bongo Cat alternative, Swift/C&#43;&#43;, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）
+- [wquguru/cicada](https://github.com/wquguru/cicada) - 知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.
 
 ---
 
