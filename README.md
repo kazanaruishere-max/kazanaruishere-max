@@ -63,11 +63,11 @@
 
 ### 👷 Currently Working On
 
-- [kazanaruishere-max/Opencode-Config](https://github.com/kazanaruishere-max/Opencode-Config) - 
+- [AeternaQT/aeterna-workflow-template](https://github.com/AeternaQT/aeterna-workflow-template) - Harness-neutral agentic engineering workflow template (research, architecture, task-protocol, build, verify, handoff)
+- [AeternaQT/.github](https://github.com/AeternaQT/.github) - AeternaQT organization profile, disclaimer, and security policy
 - [kazanaruishere-max/AETERNA](https://github.com/kazanaruishere-max/AETERNA) - 
+- [kazanaruishere-max/Opencode-Config](https://github.com/kazanaruishere-max/Opencode-Config) - 
 - [kazanaruishere-max/OpenAeterna](https://github.com/kazanaruishere-max/OpenAeterna) - Deterministic XAUUSD quantitative research engine (AGPL-3.0-only)
-- [kazanaruishere-max/Test-soal-LKS-AI-ENGINEER](https://github.com/kazanaruishere-max/Test-soal-LKS-AI-ENGINEER) - 
-- [IDARRRZ/agate-game](https://github.com/IDARRRZ/agate-game) - 
 
 ### 🌱 Latest Projects
 
@@ -79,11 +79,11 @@
 
 ### 🔨 Recent Pull Requests
 
+- [chore: remove tracked EA HTML reports](https://github.com/kazanaruishere-max/AETERNA/pull/89) on [kazanaruishere-max/AETERNA](https://github.com/kazanaruishere-max/AETERNA)
 - [test(runtime): implement restart gap replay E2E verification suite](https://github.com/kazanaruishere-max/AETERNA/pull/88) on [kazanaruishere-max/AETERNA](https://github.com/kazanaruishere-max/AETERNA)
 - [feat(runtime): implement restart gap detection and replay engine](https://github.com/kazanaruishere-max/AETERNA/pull/87) on [kazanaruishere-max/AETERNA](https://github.com/kazanaruishere-max/AETERNA)
 - [feat(db): idempotent restart gap migration and replay repository methods](https://github.com/kazanaruishere-max/AETERNA/pull/86) on [kazanaruishere-max/AETERNA](https://github.com/kazanaruishere-max/AETERNA)
 - [feat(schema): add restart gap replay schema and domain models](https://github.com/kazanaruishere-max/AETERNA/pull/85) on [kazanaruishere-max/AETERNA](https://github.com/kazanaruishere-max/AETERNA)
-- [docs(runtime): define restart gap replay contract](https://github.com/kazanaruishere-max/AETERNA/pull/84) on [kazanaruishere-max/AETERNA](https://github.com/kazanaruishere-max/AETERNA)
 
 ### ⭐ Recent Stars
 
