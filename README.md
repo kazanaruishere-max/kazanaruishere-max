@@ -65,33 +65,33 @@
 
 - [kazanaruishere-max/AETERNA](https://github.com/kazanaruishere-max/AETERNA) - Multi-asset quantitative trading architecture (Python, Rust/PyO3, Go Watchdog, MQL5, SQLite WAL) with deterministic regime classification, UniversalSizer, and fail-closed risk gates.
 - [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything) - Starter Kit Everything (SKE) - harness-neutral, intent-driven starter kit for AI agents (OpenCode, Claude Code, Codex, Antigravity, omp). Tell the agent what to build; it reshapes the template.
+- [kazanaruishere-max/Portofolio-Kazanaru-V1](https://github.com/kazanaruishere-max/Portofolio-Kazanaru-V1) - 
 - [kazanaruishere-max/EcoRig](https://github.com/kazanaruishere-max/EcoRig) - 
 - [kazanaruishere-max/SEITH-WARDEN](https://github.com/kazanaruishere-max/SEITH-WARDEN) - B2B RegTech compliance engine for Indonesian Fintech (OJK PADK 2026) &amp; Marketplace PPh 22 reconciliation (PMK 37/2025) - deterministic Decimal math, local PII redaction, and Langflow AI.
-- [AeternaQT/aeterna-workflow-template](https://github.com/AeternaQT/aeterna-workflow-template) - Harness-neutral agentic engineering workflow template (research, architecture, task-protocol, build, verify, handoff)
 
 ### 🌱 Latest Projects
 
+- [kazanaruishere-max/Portofolio-Kazanaru-V1](https://github.com/kazanaruishere-max/Portofolio-Kazanaru-V1) - 
 - [kazanaruishere-max/EcoRig](https://github.com/kazanaruishere-max/EcoRig) - 
 - [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything) - Starter Kit Everything (SKE) - harness-neutral, intent-driven starter kit for AI agents (OpenCode, Claude Code, Codex, Antigravity, omp). Tell the agent what to build; it reshapes the template.
 - [kazanaruishere-max/OpenAeterna](https://github.com/kazanaruishere-max/OpenAeterna) - Deterministic XAUUSD quantitative research engine (AGPL-3.0-only)
 - [kazanaruishere-max/AETERNA](https://github.com/kazanaruishere-max/AETERNA) - Multi-asset quantitative trading architecture (Python, Rust/PyO3, Go Watchdog, MQL5, SQLite WAL) with deterministic regime classification, UniversalSizer, and fail-closed risk gates.
-- [kazanaruishere-max/SEITH-WARDEN](https://github.com/kazanaruishere-max/SEITH-WARDEN) - B2B RegTech compliance engine for Indonesian Fintech (OJK PADK 2026) &amp; Marketplace PPh 22 reconciliation (PMK 37/2025) - deterministic Decimal math, local PII redaction, and Langflow AI.
 
 ### 🔨 Recent Pull Requests
 
-- [feat(execution): wire fail-closed ledger provider into runtime bundle](https://github.com/kazanaruishere-max/AETERNA/pull/96) on [kazanaruishere-max/AETERNA](https://github.com/kazanaruishere-max/AETERNA)
-- [feat(runtime): BE_TRAIL_1_5 execution, MT5 position rehydration, and scheduled demo launcher](https://github.com/kazanaruishere-max/AETERNA/pull/95) on [kazanaruishere-max/AETERNA](https://github.com/kazanaruishere-max/AETERNA)
-- [docs(readme): upstream license note, identity limit, comparison sentence](https://github.com/kazanaruishere-max/starter-kit-everything/pull/12) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
-- [docs(readme): tighten first screen, dedupe, soften beta ask](https://github.com/kazanaruishere-max/starter-kit-everything/pull/11) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
-- [docs(plan): v1.1 identity rewrite, adopt mode, artifact split](https://github.com/kazanaruishere-max/starter-kit-everything/pull/10) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
+- [docs: add 1:1 SKE logo to README hero section](https://github.com/kazanaruishere-max/starter-kit-everything/pull/25) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
+- [docs(wave4b): open-source README polish &amp; leaner package whitelist](https://github.com/kazanaruishere-max/starter-kit-everything/pull/24) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
+- [feat: integrate SKE Waves 1–4A (safety, audit, e2e, preflight, robotics pack, bin CLI &amp; init)](https://github.com/kazanaruishere-max/starter-kit-everything/pull/23) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
+- [feat(wave4a): bin CLI, package files whitelist &amp; selective ske init installer](https://github.com/kazanaruishere-max/starter-kit-everything/pull/22) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
+- [feat(wave3b): opt-in robotics domain pack (C&#43;&#43;/ROS 2 &amp; physical safety tiers)](https://github.com/kazanaruishere-max/starter-kit-everything/pull/21) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
 
 ### ⭐ Recent Stars
 
+- [ruuOnChain/101-Quant-Strategies](https://github.com/ruuOnChain/101-Quant-Strategies) - 101 open-source quant strategies, tested against a placebo and graded without mercy. Stat arb, options, crypto, ML and more.
+- [kazanaruishere-max/Intern-Search](https://github.com/kazanaruishere-max/Intern-Search) - Semi-autonomous intern/PKL search tool with CV-fit scoring, multi-source scraping (Google Maps / Glints / LinkedIn), auto-draft WFA for candidates &gt;10 km, and a human-in-the-loop design.
 - [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) - Open, Multi-modal Catalog for Data &amp; AI
 - [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) - Your AI trading terminal assistant for US stocks, commodities, forex, and crypto.
 - [GiacomoGhi/ath-quant-desk](https://github.com/GiacomoGhi/ath-quant-desk) - 
-- [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything) - Starter Kit Everything (SKE) - harness-neutral, intent-driven starter kit for AI agents (OpenCode, Claude Code, Codex, Antigravity, omp). Tell the agent what to build; it reshapes the template.
-- [anthropics/rattle](https://github.com/anthropics/rattle) - 
 
 ---
 
