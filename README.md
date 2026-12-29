@@ -21,8 +21,8 @@
 
 ### 👷 Currently Working On
 
-- [kazanaruishere-max/AETERNA](https://github.com/kazanaruishere-max/AETERNA) - Multi-asset quantitative trading architecture (Python, Rust/PyO3, Go Watchdog, MQL5, SQLite WAL) with deterministic regime classification, UniversalSizer, and fail-closed risk gates.
 - [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything) - Starter Kit Everything (SKE) - harness-neutral, intent-driven starter kit for AI agents (OpenCode, Claude Code, Codex, Antigravity, omp). Tell the agent what to build; it reshapes the template.
+- [kazanaruishere-max/AETERNA](https://github.com/kazanaruishere-max/AETERNA) - Multi-asset quantitative trading architecture (Python, Rust/PyO3, Go Watchdog, MQL5, SQLite WAL) with deterministic regime classification, UniversalSizer, and fail-closed risk gates.
 - [kazanaruishere-max/Portofolio-Kazanaru-V1](https://github.com/kazanaruishere-max/Portofolio-Kazanaru-V1) - 
 - [kazanaruishere-max/EcoRig](https://github.com/kazanaruishere-max/EcoRig) - 
 - [kazanaruishere-max/SEITH-WARDEN](https://github.com/kazanaruishere-max/SEITH-WARDEN) - B2B RegTech compliance engine for Indonesian Fintech (OJK PADK 2026) &amp; Marketplace PPh 22 reconciliation (PMK 37/2025) - deterministic Decimal math, local PII redaction, and Langflow AI.
@@ -37,11 +37,11 @@
 
 ### 🔨 Recent Pull Requests
 
-- [docs: add 1:1 SKE logo to README hero section](https://github.com/kazanaruishere-max/starter-kit-everything/pull/25) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
-- [docs(wave4b): open-source README polish &amp; leaner package whitelist](https://github.com/kazanaruishere-max/starter-kit-everything/pull/24) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
-- [feat: integrate SKE Waves 1–4A (safety, audit, e2e, preflight, robotics pack, bin CLI &amp; init)](https://github.com/kazanaruishere-max/starter-kit-everything/pull/23) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
-- [feat(wave4a): bin CLI, package files whitelist &amp; selective ske init installer](https://github.com/kazanaruishere-max/starter-kit-everything/pull/22) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
-- [feat(wave3b): opt-in robotics domain pack (C&#43;&#43;/ROS 2 &amp; physical safety tiers)](https://github.com/kazanaruishere-max/starter-kit-everything/pull/21) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
+- [docs(beta): polish README.md and sync 9-language docs/i18n](https://github.com/kazanaruishere-max/starter-kit-everything/pull/33) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
+- [chore: remove AeternaQT references &amp; align first-party MIT ownership](https://github.com/kazanaruishere-max/starter-kit-everything/pull/32) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
+- [feat(wave6c): dirty-state resilience, sync/upgrade safety, harness conformance &amp; gitleaks SHA-256](https://github.com/kazanaruishere-max/starter-kit-everything/pull/31) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
+- [feat(wave6b): prompt-injection hardening, guard escape fixes &amp; draft-only ske release-prep](https://github.com/kazanaruishere-max/starter-kit-everything/pull/30) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
+- [feat(wave6a): beta CLI UX hardening, atomic init, read-only audit &amp; fresh-install CI gate](https://github.com/kazanaruishere-max/starter-kit-everything/pull/29) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
 
 ### ⭐ Recent Stars
 
