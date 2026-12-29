@@ -1,0 +1,39 @@
+name: Daily Digest
+
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-digest
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Render digest for previous UTC day
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: kazanaruishere-max
+        run: python3 .github/scripts/daily_digest.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "kazanaruishere-max"
+          git config user.email "231791218+kazanaruishere-max@users.noreply.github.com"
+          git pull --rebase --autostash
+          if git diff --quiet -- ACTIVITY.md; then
+            echo "No digest change"
+            exit 0
+          fi
+          git add ACTIVITY.md
+          git commit -m "chore(digest): $(date -u +%F) activity"
+          git push

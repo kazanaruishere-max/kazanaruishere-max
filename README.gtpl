@@ -17,6 +17,8 @@
   <img src="https://raw.githubusercontent.com/kazanaruishere-max/kazanaruishere-max/main/github-metrics.svg" alt="GitHub Metrics" width="60%" />
 </p>
 
+- 📈 [Daily activity digest](ACTIVITY.md)
+
 ---
 
 ### 👷 Currently Working On
