@@ -17,6 +17,8 @@
   <img src="https://raw.githubusercontent.com/kazanaruishere-max/kazanaruishere-max/main/github-metrics.svg" alt="GitHub Metrics" width="60%" />
 </p>
 
+- 📈 [Daily activity digest](ACTIVITY.md)
+
 ---
 
 ### 👷 Currently Working On
@@ -37,11 +39,11 @@
 
 ### 🔨 Recent Pull Requests
 
+- [docs(release): finalize v0.1.0-beta.1 pre-release notes](https://github.com/kazanaruishere-max/starter-kit-everything/pull/34) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
 - [docs(beta): polish README.md and sync 9-language docs/i18n](https://github.com/kazanaruishere-max/starter-kit-everything/pull/33) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
 - [chore: remove AeternaQT references &amp; align first-party MIT ownership](https://github.com/kazanaruishere-max/starter-kit-everything/pull/32) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
 - [feat(wave6c): dirty-state resilience, sync/upgrade safety, harness conformance &amp; gitleaks SHA-256](https://github.com/kazanaruishere-max/starter-kit-everything/pull/31) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
 - [feat(wave6b): prompt-injection hardening, guard escape fixes &amp; draft-only ske release-prep](https://github.com/kazanaruishere-max/starter-kit-everything/pull/30) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
-- [feat(wave6a): beta CLI UX hardening, atomic init, read-only audit &amp; fresh-install CI gate](https://github.com/kazanaruishere-max/starter-kit-everything/pull/29) on [kazanaruishere-max/starter-kit-everything](https://github.com/kazanaruishere-max/starter-kit-everything)
 
 ### ⭐ Recent Stars
 
