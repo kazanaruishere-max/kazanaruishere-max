@@ -7,7 +7,6 @@
   <a href="https://github.com/kazanaruishere-max" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/github/followers/kazanaruishere-max?logo=github&style=for-the-badge&color=6e40c9&labelColor=1c1917&label=FOLLOWERS" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=kazanaruishere-max&label=PROFILE+VIEWS&style=for-the-badge&color=6e40c9" alt="Profile views" />
 </p>
 
 ---
